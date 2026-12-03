@@ -2,7 +2,7 @@ module github.com/go-ruby-age/age
 
 go 1.27.1
 
-require filippo.io/age v1.3.2
+require filippo.io/age v1.4.0
 
 require (
 	filippo.io/hpke v0.4.0 // indirect
